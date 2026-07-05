@@ -1,0 +1,9 @@
+
+def main():
+    minimum_of_two = lambda a, b: a if a < b else b
+    
+    num1, num2 = 12, 45
+    print(f"Minimum of {num1} and {num2} is: {minimum_of_two(num1, num2)}")
+
+if __name__ == "__main__":
+    main()
